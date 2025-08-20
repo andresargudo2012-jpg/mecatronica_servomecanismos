@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundamentos de Máquinas Simples</title>
+    <!-- Incluir Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0b0c10;
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <!-- Navbar de navegación con los subtemas -->
+    <nav class="bg-gray-800 bg-opacity-70 backdrop-blur-sm sticky top-0 z-50 p-4">
+        <div class="container mx-auto flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+            <a href="#" class="text-2xl font-bold text-sky-400">Máquinas Simples</a>
+            <div class="flex flex-wrap justify-center sm:justify-end gap-2">
+                <a href="#historia" class="py-2 px-4 rounded-full bg-sky-600 hover:bg-sky-500 transition-colors duration-300 shadow-lg">Historia y Fundamentos</a>
+                <a href="#ejemplos" class="py-2 px-4 rounded-full bg-sky-600 hover:bg-sky-500 transition-colors duration-300 shadow-lg">Ejemplos</a>
+                <a href="#mecanismos" class="py-2 px-4 rounded-full bg-sky-600 hover:bg-sky-500 transition-colors duration-300 shadow-lg">Tipos de Mecanismos</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="container mx-auto mt-8 p-6 space-y-12">
+
+        <!-- Sección 1: Historia y Fundamentos -->
+        <section id="historia" class="bg-gray-900 bg-opacity-50 p-6 rounded-3xl shadow-2xl">
+            <h2 class="text-3xl font-bold mb-4 text-sky-400">1. Historia y fundamentos de las máquinas simples</h2>
+            
+            <h3 class="text-xl font-semibold mt-6 mb-2">Introducción: ¿Qué es una máquina simple?</h3>
+            <p class="text-gray-300 leading-relaxed">
+                Una máquina simple es un dispositivo mecánico que cambia la dirección o la magnitud de una fuerza. Su propósito principal es facilitar el trabajo al requerir menos esfuerzo para mover o levantar objetos pesados. Estas máquinas son la base de la ingeniería y la mecánica.
+            </p>
+            
+            <h3 class="text-xl font-semibold mt-6 mb-2">Historia</h3>
+            <p class="text-gray-300 leading-relaxed">
+                Las máquinas simples han sido utilizadas por la humanidad desde tiempos prehistóricos. El uso de la palanca y la cuña se remonta a la Edad de Piedra. Sin embargo, su estudio formal comenzó con los antiguos griegos, quienes fueron los primeros en teorizar sobre su funcionamiento.
+            </p>
+            <ul class="list-disc list-inside text-gray-300 space-y-2 mt-4 ml-4">
+                <li><strong class="text-sky-400">Arquímedes</strong> es considerado el padre de la mecánica teórica. Él documentó los principios del funcionamiento de la palanca, la polea y el tornillo.</li>
+                <li>Durante el <strong class="text-sky-400">Renacimiento</strong>, ingenieros como Leonardo da Vinci aplicaron estos principios en sus diseños.</li>
+            </ul>
+            
+            <h3 class="text-xl font-semibold mt-6 mb-2">Conceptos clave</h3>
+            <p class="text-gray-300 leading-relaxed">
+                Aquí tienes los conceptos más importantes: Fuerza de entrada, Fuerza de salida y la Ventaja mecánica.
+            </p>
+            
+            <!-- Contenedor para imágenes y videos -->
+            <div class="mt-8 flex flex-col md:flex-row items-center justify-center gap-6">
+                <!-- Imagen de una palanca -->
+                <div class="bg-gray-800 p-4 rounded-xl shadow-inner max-w-sm">
+                    <img src="https://placehold.co/400x250/0f172a/94a3b8?text=Palanca+con+Fuerzas" alt="Imagen de una palanca con fuerzas" class="rounded-lg w-full h-auto">
+                    <p class="text-center text-sm text-gray-400 mt-2">Diagrama de una palanca con esfuerzo, resistencia y fulcro.</p>
+                </div>
+                <!-- Video sobre la ventaja mecánica -->
+                <div class="bg-gray-800 p-4 rounded-xl shadow-inner max-w-sm">
+                    <img src="https://placehold.co/400x250/0f172a/94a3b8?text=Video+Ventaja+Mecánica" alt="Video de demostración de ventaja mecánica" class="rounded-lg w-full h-auto">
+                    <p class="text-center text-sm text-gray-400 mt-2">Video explicando la ventaja mecánica de las máquinas simples.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Sección 2: Ejemplos de Máquinas Simples -->
+        <section id="ejemplos" class="bg-gray-900 bg-opacity-50 p-6 rounded-3xl shadow-2xl">
+            <h2 class="text-3xl font-bold mb-4 text-sky-400">2. Ejemplos de máquinas simples</h2>
+            <p class="text-gray-300 mb-6">
+                Existen seis tipos principales de máquinas simples. A continuación, se describen con ejemplos prácticos.
+            </p>
+            
+            <div class="space-y-8">
+                <!-- Palanca -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Palanca</h3>
+                    <p class="text-gray-300 mt-2">Una barra rígida que gira sobre un punto de apoyo o fulcro. Se usa para levantar o mover cargas pesadas. <br> Ejemplos: Un sube y baja, unas tijeras, una carretilla.</p>
+                    <img src="https://placehold.co/400x250/1e293b/a5b4fc?text=Clases+de+Palancas" alt="Imagen de las tres clases de palancas" class="mt-4 rounded-lg w-full md:w-1/2">
+                </div>
+
+                <!-- Plano Inclinado -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Plano inclinado</h3>
+                    <p class="text-gray-300 mt-2">Una superficie plana en ángulo. Permite mover un objeto a una altura mayor con menos fuerza. <br> Ejemplos: Una rampa, una carretera de montaña.</p>
+                </div>
+                
+                <!-- Tornillo -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Tornillo</h3>
+                    <p class="text-gray-300 mt-2">Un plano inclinado envuelto alrededor de un cilindro. Convierte el movimiento de rotación en movimiento lineal. <br> Ejemplos: Un tornillo de madera, un sacacorchos.</p>
+                    <img src="https://placehold.co/400x250/1e293b/a5b4fc?text=Tornillo+y+Plano+Inclinado" alt="Imagen de un tornillo explicado con un plano inclinado" class="mt-4 rounded-lg w-full md:w-1/2">
+                </div>
+
+                <!-- Cuña -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Cuña</h3>
+                    <p class="text-gray-300 mt-2">Un plano inclinado con una o dos superficies en ángulo. Se usa para separar objetos o levantar cargas. <br> Ejemplos: Un hacha, un cuchillo.</p>
+                </div>
+
+                <!-- Polea -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Polea</h3>
+                    <p class="text-gray-300 mt-2">Una rueda con un canal por donde pasa una cuerda. Puede cambiar la dirección de una fuerza o multiplicar el esfuerzo. <br> Ejemplos: Un mástil de bandera, una grúa de construcción.</p>
+                    <div class="mt-4">
+                        <img src="https://placehold.co/400x250/1e293b/a5b4fc?text=Video+de+Poleas" alt="Video de demostración de sistemas de poleas" class="rounded-lg w-full md:w-1/2">
+                        <p class="text-center text-sm text-gray-400 mt-2">Video demostrando el funcionamiento de los sistemas de poleas.</p>
+                    </div>
+                </div>
+
+                <!-- Rueda y Eje -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Rueda y eje</h3>
+                    <p class="text-gray-300 mt-2">Un disco conectado a una barra central (eje). Se usa para mover objetos con menor esfuerzo o para aumentar la velocidad. <br> Ejemplos: El volante de un auto, una manivela, una bicicleta.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 3: Tipos de Mecanismos -->
+        <section id="mecanismos" class="bg-gray-900 bg-opacity-50 p-6 rounded-3xl shadow-2xl">
+            <h2 class="text-3xl font-bold mb-4 text-sky-400">3. Tipos de mecanismos</h2>
+            <p class="text-gray-300 mb-6">
+                Los mecanismos son conjuntos de máquinas simples que trabajan juntas para lograr un objetivo.
+            </p>
+            
+            <div class="space-y-8">
+                <!-- Engranajes -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Engranajes</h3>
+                    <p class="text-gray-300 mt-2">Son ruedas dentadas que transmiten movimiento y fuerza. Se usan para cambiar la velocidad, la dirección o el par de un motor. <br> Ejemplos: Los engranajes de un reloj, la caja de cambios de un automóvil.</p>
+                </div>
+                
+                <!-- Cremallera -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Cremallera</h3>
+                    <p class="text-gray-300 mt-2">Un engranaje lineal (barra con dientes) que, al interactuar con un engranaje circular, convierte el movimiento de rotación en movimiento lineal. <br> Ejemplos: El sistema de dirección de un auto, las puertas de garaje automáticas.</p>
+                </div>
+                
+                <!-- Manivela y Biela -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Manivela y biela</h3>
+                    <p class="text-gray-300 mt-2">Un mecanismo que convierte el movimiento circular en movimiento lineal alternativo. <br> Ejemplos: El pistón de un motor de combustión interna.</p>
+                </div>
+                
+                <!-- Leva y Seguidor -->
+                <div class="bg-gray-800 p-4 rounded-2xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-sky-300">Leva y seguidor</h3>
+                    <p class="text-gray-300 mt-2">Una leva (un componente con una forma irregular) que transmite movimiento a un seguidor. <br> Ejemplos: El árbol de levas de un motor de auto.</p>
+                    <div class="mt-4">
+                        <img src="https://placehold.co/400x250/1e293b/a5b4fc?text=Video+de+Mecanismos" alt="Video de demostración de diferentes tipos de mecanismos" class="rounded-lg w-full md:w-1/2">
+                        <p class="text-center text-sm text-gray-400 mt-2">Video demostrando el funcionamiento de distintos mecanismos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 bg-opacity-70 text-center p-4 mt-12 rounded-t-3xl shadow-inner">
+        <p class="text-gray-400 text-sm">Contenido educativo generado para la asignatura de servomecanismos.</p>
+    </footer>
+
+</body>
+</html>
